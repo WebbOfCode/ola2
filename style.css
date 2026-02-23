@@ -1,0 +1,172 @@
+
+
+/* CSS for OLA2.html */
+/* This file contains the styles for the OLA2.html page. It defines the fonts, colors, and layout of the page. */
+/* The styles are applied to the body, headings, navigation bar, lists, tables, and footer. */
+
+
+/*these are the two fonts i imported from google fonts*/
+.allerta-stencil-regular {
+  font-family: "Allerta Stencil", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.oswald-regular {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+
+/* header styling*/
+h1 {
+    font-family: "Oswald", sans-serif;
+  color: #A89957;
+  font-size: 5em;
+  text-align: center;
+  text-shadow: #4D5E2F 2px 2px 4px;
+}
+/*sub header styling */
+h2 {
+
+  color: #A89957;
+  font-size: 2.5em;
+  text-align: left;
+}
+/*whole pafge styling for back ground and text color*/
+body {
+/*background color and gradient *whole* page from cssgradient.io */  
+background: #37422f;
+background: linear-gradient(43deg, rgba(55, 66, 47, 1) 3%, rgba(47, 58, 35, 1) 65%, rgba(186, 214, 100, 1) 100%, rgba(199, 194, 157, 1) 100%);
+
+color: #E6E8D8;
+}
+
+/*navigation bar sytles*/
+nav {
+  background-color: #A89957;
+  padding: 5px;
+  text-align: left;
+  color: #4D5E2F;
+border: dashed 3px #4D5E2F;
+}
+/* makes the bar horizontal and removes the bullets and spacing that always default*/
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+/* this makes the individual list items in the nav bar horizontal instead of stacked*/
+nav li {
+  display: inline-block;
+}
+/*changes text color and background of the links in the nav bar */
+nav li a {
+        font-family: "Allerta Stencil", sans-serif;
+
+  display: block;
+  color: #4D5E2F;
+  padding: 8px 16px;
+  text-decoration-style: solid;  /* add a solid underline */
+}
+/* this makes the color of text && background of links in the nav bar when you hover*/
+nav li a:hover {
+  background-color: #4D5E2F;
+  color: #FFFFFF;
+}
+ul{
+    /*ul styling*/
+    list-style-type: square;
+    text-shadow: #A89957 1px 1px 2px;
+}
+nav a.active {
+  background-color: #4D5E2F;
+  color: white;
+}
+/* table styling */
+table {
+ background-color: #4B5320;
+ border-radius: 12% 88% 12% 88% / 85% 7% 93% 15% ;
+  border-collapse: collapse;
+  border-color: #A89957;
+  border-style: dashed;
+  border-width: 2px;
+  width: 100%;
+  color: #E6E8D8;
+}
+/* styling for the table headers.... adds dashed border, padding and alignment */
+
+th, td {   
+
+  border: dashed 2px #A89957;
+  padding: 8px;
+  text-align: left;
+}
+
+th {    
+
+  background-color: #A89957;
+  color: #2F3A23;
+}
+
+/*applies the allerta stencil font to all the text in the page except for the header which uses oswald*/
+h2, h3, h4, h5, h6, p, nav, table, th, td, footer, div {
+        font-family: "Allerta Stencil", sans-serif;
+}
+h6{
+    color: #A89957;
+}
+/*footer styling same as nav*/
+footer {   
+border-color: #E6E8D8;
+  background-color: #A89957;
+  color: #4D5E2F;
+  text-align: center;
+  padding: 3px;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+}
+/* paragraph and div styles for the skill section.. centers the text */
+p {
+    font-size: 1.5em;
+}
+div {
+    text-align: center;
+    
+}
+#great {
+    text-align: left;
+}
+
+ol {
+  list-style-type: upper-roman;
+}
+
+ol ol {
+  list-style-type: decimal;
+}
+/*style for the skill sect.. uses a flexbox technique to make the subcategories of skills side by side-- auto screensize and adds gap between them */
+#Skills {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+}
+/*styling for the skill categories-- makes them take up equal space and centers the text*/
+.skill-category {
+    flex: 1;
+    text-align: center;
+}
+/*border and color for the skill cat headings*/
+.skill-category h3 {
+    color: #A89957;
+    border-bottom: 2px solid #A89957;
+    padding-bottom: 8px;
+}
+/*makes the skills align left and display in a column instead of a row*/
+.skill-category ul {
+    text-align: left;
+    display: inline-block;
+}

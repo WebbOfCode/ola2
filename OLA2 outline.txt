@@ -1,0 +1,48 @@
+Page 1: OLA1 (Personal Homepage)
+- Header: Site title/name
+- Navigation: links to OLA1 and OLA2
+- Main Content:
+  - About Me
+  - Image + caption/credit
+  - Favorite Website link
+  - Hobbies list (custom bullet style)
+  - Favorites table (thead/tbody)
+  - Bookmark to Top
+- Footer: copyright/contact
+
+Page 2: OLA2 (CV Page)
+- Header: "My CV" in Header Font imported from google api--- 
+- Navigation: Here there will be the links to the OLA1 page and the OLA2 page as well as the ola instructions and a link to my resume
+- Main Content:
+
+  - Education
+				Completed Associate at Nashville State and currently pursuing Bachelor's degree in Computer Science at MTSU with a cybersecurity concentration. 
+				Combining military discipline with academic theory for cleaner code and better solutions.
+ 
+- Skills
+
+add coding skills in a regular ul list:
+HTML;  CSS; JavaScript; Python; Java; c++;  C shell
+Linux;  MARIE (Machine Architecture that is Really Intuitive and Easy)
+
+
+- Work I've Done
+A list of 3 of my most recent projects that i have been working on will be listed in table format with links.
+1. Traffic wiz from dbms
+2. smart wheel research from software engineering
+3. Cdence personal project 
+
+
+- Bookmark to Top
+- Footer: copyright/contact
+	This will have the following: Copyright 2026 Demarick Webb-Rivera created for CSCI 4410 Web Technologies Middle Tennessee State University
+
+Reflection (Stage 3)
+- What changed and why:
+ I added a footer section and the nav bar to the ola1 page, as well as I removed all inline styling and refered all styling to the external style.css file. I did that because the instructions required it, but it lso made the overall page look more appealing.
+more uniformed and flow smoother. I also added more skills and made them appear vertically for more prettier styling. I also added a marker to the bookmarks bar that hioghlights the current page that you are on as well as it highlights the links as you scroll over them. I did that witht the help of youube and w3 schools website.
+- Hardest part and why: For me the hardest part was instilling the navigation bar portions and making them as visually appealing as i wanted them to be. I also had to do a little research on how to get the skills section to be horizontal block displayed and once i found that I was good.  
+- One mistake and how it was fixed
+I think the main mistake that I made was not properlly labelling my tags in the OLA1 assignment. So when I went back to edit the file and tie in to the style.css file it was a little more challenging to make things more consistent across. So i had to go back and basically double check and triple check everything to make sure that it was all formatted the same and appeared as the website outline mentions. That made a spiral of mistakes leading to me setting my div styling for me skills section being centered, but that threw all of my other unorderded lists off making the whole page format completely off. So I just set an id on the specific divs and gave each one its own formatting. 
+resources used:
+https://www.w3schools.com/css/css_navbar.asp

@@ -1,0 +1,56 @@
+//// link to github
+
+
+TOP
+-H1---	Header for the whole site:
+
+This Is My Portfolio Website	
+
+
+H2--	Section 1: Introduction and About Me
+P-- My name is (highlighted and bold) Demarick Webb and I am a computer science student. I am in my senior year at Middle Tennessee State University. After Completing High School, I joined the United States Army. I served in the Army as an information technology specialist. While I was in the Army I learned many valuable skills that have helped me in my studies and career. I lived in a couple fun places such as Daegu, South Korea and Colorado Springs, Colorado.. After my time in the Army I spent about 2 years travelling and spending time with family before starting my journey at Nashville State community College to study computer science. I got my associates degree in 2024 and transferred to MTSU to finish my bachelors degree and one day work for a company or the government as a cybersecurity analyst or engineer. In my free time I enjoy playing video games, watching sports, and spending time with friends and family.
+
+
+
+h3--		Section 2: Professional Portfolio image
+An image of me will got here
+<p> short explanation what the image represents and why it is meaningful to you.
+
+
+
+
+Section 3: Lists
+I will have an unordeed list with my top athletes  
+I will have an ordered list with the top 10 greatest athletes
+nested list + short explanation what lists will be
+Section 4: Class schedule table
+- thead + tbody + rowspan/colspan + short explanation describing what the lists contain
+
+
+
+Section 5: External link here
+I willl have a link to my professional portfolio as well as a link to the instructions to the OLA 1 assignment to easily refer back to.
+
+section 6: Table with my current class schedule
+
+Section 7: Book Mark
+Return to top here
+Simple return to top button
+
+
+
+
+REFLECTION
+
+
+What changed between your Stage 1 outline and your final HTML? Why did you change it? 
+
+There wasnt much that changed from my original outline. The order of when the external link is included is changed from 5th to 3rd. I also had to add two seperate tables becuase I couldnt figure out how to use row span and colpspan in the same table.
+I also decided to add a background to make my page look more lively and add colors to the text as well.
+
+What was the hardest part to implement correctly, and why?
+i THINK THE TABLES WERE THE hardest part of the OLA to implement all because of the formatting. But I went back to the class instructions and followed along
+with it and was able to create a table with borders
+
+Describe one mistake you made and how you fixed it. THE ONLY MISTAKE I originally made while doing this was using the default bullet points for the lists, Once i saw that they were to be anything except default then I 
+applied each style seperate for each list and it worked. I think if you pay attention in class this OLA will be simple. 
